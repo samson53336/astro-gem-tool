@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Private Astro Gem Tool</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<h1>🔒 Private Astro Gem Tool</h1>
+
+<form id="astroForm" novalidate>
+  <label>
+    Full Name
+    <input id="name" required />
+  </label>
+
+  <label>
+    Date of Birth
+<input
+  type="text"
+  id="dob"
+  placeholder="DD/MM/YYYY"
+  inputmode="numeric"
+  maxlength="10"
+/>
+  </label>
+
+  
+
+<label>
+  Astrology System
+  <select id="system">
+    <option value="Western">Western</option>
+    <option value="Vedic">Vedic</option>
+    <option value="Numerology">Numerology</option>
+    <option value="Chinese">Chinese</option>
+  </select>
+</label>
+
+<label>
+  Astrology Mode
+  <select id="astroMode">
+    <option value="western">Western</option>
+    <option value="vedic">Vedic</option>
+    <option value="combined" selected>Combined</option>
+  </select>
+</label>
+
+  <label>
+    Intention
+    <select id="intention">
+      <option>Love</option>
+      <option>Career</option>
+      <option>Peace</option>
+      <option>Prosperity</option>
+      <option>Protection</option>
+    </select>
+  </label>
+
+  <button type="submit">Reveal Recommendation</button>
+</form>
+
+<section class="result" id="result" hidden></section>
+
+<section class="actions" id="actions" hidden>
+  <button id="printBtn">🖨 Print</button>
+  <button id="whatsappBtn">📲 WhatsApp</button>
+</section>
+<!-- Print-only Header -->
+<div class="print-header">
+  <img src="logo.png" alt="Zoya Gems & Jewells Logo" />
+  <div class="print-brand">
+    <strong>Zoya Gems & Jewells</strong><br />
+    Trusted Astrology & Gemstones
+	<br/>Ph 91 7619575214
+  </div>
+</div>
+
+<script type="module" src="js/app.js"></script>
+
+</body>
+</html>
