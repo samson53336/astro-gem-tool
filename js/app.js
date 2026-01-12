@@ -145,6 +145,10 @@ import { getVedicAstrology } from "./services/vedicAstrology.js";
     "Cat’s Eye": "Cat’s Eye strengthens Ketu, aiding protection and intuition.",
     "Amethyst": "Amethyst promotes calmness and spiritual clarity."
   };
+const gemstone = getGemstone({ system, zodiac, number, intention });
+const gemstoneExplanation =
+  GEMSTONE_EXPLANATIONS[gemstone] ||
+  "This gemstone is traditionally recommended to balance planetary energies.";
 
   /* =========================
      Utilities
@@ -280,3 +284,4 @@ ${BRAND_WATERMARK}`;
   });
 
 })();
+
