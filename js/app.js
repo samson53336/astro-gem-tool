@@ -29,6 +29,9 @@ import { getVedicAstrology } from "./services/vedicAstrology.js";
 
   let lastResult = "";
 
+  // Declare zodiac in the outer scope
+  let zodiac;
+
   /* =========================
      Date Helpers (UNCHANGED)
      ========================= */
@@ -206,7 +209,8 @@ _${BRAND_WATERMARK}_
     if (!dob) return alert("Invalid date format. Use DD/MM/YYYY");
 
     const year = dob.getFullYear();
-    const zodiac = getZodiac(dob);
+    // Assign zodiac in outer scope
+    zodiac = getZodiac(dob);
     const element = getElement(zodiac);
     const number = getNameNumber(name);
     const chinese = getChineseZodiac(year);
@@ -284,4 +288,3 @@ ${BRAND_WATERMARK}`;
   });
 
 })();
-
